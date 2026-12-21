@@ -1,0 +1,49 @@
+name: Build Xcode project
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+jobs:
+  build-xcode-project:
+    runs-on: xcode-27
+    timeout-minutes: 30
+    env:
+      # The xcode-27 image defaults to Xcode 27.1. Use 27.3, the version this project is developed with.
+      DEVELOPER_DIR: /Applications/Xcode_27.3.app/Contents/Developer
+      PROJECT: Matthew Lonis.xcodeproj
+      SCHEME: Matthew Lonis
+    steps:
+      - uses: actions/checkout@v7
+      # Simulator names change with each runner image, so pick an iPhone on the newest iOS runtime installed.
+      - name: Pick a simulator
+        id: simulator
+        run: |
+          udid=$(xcrun simctl list devices available --json | jq -r '
+            [.devices | to_entries[]
+              | select(.key | test("SimRuntime\\.iOS-"))
+              | (.key | capture("iOS-(?<v>[0-9-]+)$").v | split("-") | map(tonumber)) as $v
+              | .value[] | select(.name | startswith("iPhone")) | {udid, name, v: $v}]
+            | (map(.v) | max) as $max | map(select(.v == $max)) | first // empty
+            | "\(.udid) \(.name) iOS \(.v | map(tostring) | join("."))"')
+          if [ -z "$udid" ]; then echo "::error::No iPhone simulator is installed"; exit 1; fi
+          echo "Using ${udid#* }"
+          echo "udid=${udid%% *}" >> "$GITHUB_OUTPUT"
+      # Builds the app and runs the unit and UI tests.
+      - name: Build and run tests
+        run: >-
+          xcodebuild test -project "$PROJECT" -scheme "$SCHEME"
+          -destination "id=${{ steps.simulator.outputs.udid }}"
+          -resultBundlePath build/TestResults.xcresult
+      - name: Upload test results
+        if: failure()
+        uses: actions/upload-artifact@v7
+        with:
+          name: TestResults
+          path: build/TestResults.xcresult
