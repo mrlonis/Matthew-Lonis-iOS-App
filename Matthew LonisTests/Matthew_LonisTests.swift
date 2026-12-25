@@ -6,29 +6,12 @@
 //  Copyright © 2020 Matthew Lonis. All rights reserved.
 //
 
-import XCTest
+import Testing
 @testable import Matthew_Lonis
 
-class Matthew_LonisTests: XCTestCase {
-
-    override func setUp() {
-        // Put setup code here. This method is called before the invocation of each test method in the class.
+struct Matthew_LonisTests {
+    // Placeholder: the app has no logic to unit test yet. The UI tests cover the tabs.
+    @Test func example() {
+        // Use `#expect(...)` to check expected conditions.
     }
-
-    override func tearDown() {
-        // Put teardown code here. This method is called after the invocation of each test method in the class.
-    }
-
-    func testExample() {
-        // This is an example of a functional test case.
-        // Use XCTAssert and related functions to verify your tests produce the correct results.
-    }
-
-    func testPerformanceExample() {
-        // This is an example of a performance test case.
-        self.measure {
-            // Put the code you want to measure the time of here.
-        }
-    }
-
 }
