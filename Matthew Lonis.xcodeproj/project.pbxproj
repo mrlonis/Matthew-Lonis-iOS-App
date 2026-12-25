@@ -3,20 +3,8 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 50;
+	objectVersion = 77;
 	objects = {
-
-/* Begin PBXBuildFile section */
-		413FD57923E666C5009C3CAD /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 413FD57823E666C5009C3CAD /* AppDelegate.swift */; };
-		413FD57B23E666C5009C3CAD /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 413FD57A23E666C5009C3CAD /* SceneDelegate.swift */; };
-		413FD57E23E666C5009C3CAD /* Matthew_Lonis.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = 413FD57C23E666C5009C3CAD /* Matthew_Lonis.xcdatamodeld */; };
-		413FD58023E666C5009C3CAD /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 413FD57F23E666C5009C3CAD /* ContentView.swift */; };
-		413FD58223E666C7009C3CAD /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 413FD58123E666C7009C3CAD /* Assets.xcassets */; };
-		413FD58523E666C7009C3CAD /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 413FD58423E666C7009C3CAD /* Preview Assets.xcassets */; };
-		413FD58823E666C7009C3CAD /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 413FD58623E666C7009C3CAD /* LaunchScreen.storyboard */; };
-		413FD59323E666C7009C3CAD /* Matthew_LonisTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 413FD59223E666C7009C3CAD /* Matthew_LonisTests.swift */; };
-		413FD59E23E666C7009C3CAD /* Matthew_LonisUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 413FD59D23E666C7009C3CAD /* Matthew_LonisUITests.swift */; };
-/* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
 		413FD58F23E666C7009C3CAD /* PBXContainerItemProxy */ = {
@@ -37,24 +25,30 @@
 
 /* Begin PBXFileReference section */
 		413FD57523E666C5009C3CAD /* Matthew Lonis.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Matthew Lonis.app"; sourceTree = BUILT_PRODUCTS_DIR; };
-		413FD57823E666C5009C3CAD /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
-		413FD57A23E666C5009C3CAD /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
-		413FD57D23E666C5009C3CAD /* Matthew_Lonis.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = Matthew_Lonis.xcdatamodel; sourceTree = "<group>"; };
-		413FD57F23E666C5009C3CAD /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
-		413FD58123E666C7009C3CAD /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		413FD58423E666C7009C3CAD /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
-		413FD58723E666C7009C3CAD /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
-		413FD58923E666C7009C3CAD /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		413FD58E23E666C7009C3CAD /* Matthew LonisTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Matthew LonisTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
-		413FD59223E666C7009C3CAD /* Matthew_LonisTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Matthew_LonisTests.swift; sourceTree = "<group>"; };
-		413FD59423E666C7009C3CAD /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		413FD59923E666C7009C3CAD /* Matthew LonisUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Matthew LonisUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
-		413FD59D23E666C7009C3CAD /* Matthew_LonisUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Matthew_LonisUITests.swift; sourceTree = "<group>"; };
-		413FD59F23E666C7009C3CAD /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		413FD5AB23E667AF009C3CAD /* .gitignore */ = {isa = PBXFileReference; lastKnownFileType = text; path = .gitignore; sourceTree = "<group>"; };
 		413FD5AC23E667AF009C3CAD /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
 		413FD5AD23E667AF009C3CAD /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		413FD57723E666C5009C3CAD /* Matthew Lonis */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Matthew Lonis";
+			sourceTree = "<group>";
+		};
+		413FD59123E666C7009C3CAD /* Matthew LonisTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Matthew LonisTests";
+			sourceTree = "<group>";
+		};
+		413FD59C23E666C7009C3CAD /* Matthew LonisUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Matthew LonisUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		413FD57223E666C5009C3CAD /* Frameworks */ = {
@@ -104,47 +98,6 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
-		413FD57723E666C5009C3CAD /* Matthew Lonis */ = {
-			isa = PBXGroup;
-			children = (
-				413FD57823E666C5009C3CAD /* AppDelegate.swift */,
-				413FD57A23E666C5009C3CAD /* SceneDelegate.swift */,
-				413FD57F23E666C5009C3CAD /* ContentView.swift */,
-				413FD58123E666C7009C3CAD /* Assets.xcassets */,
-				413FD58623E666C7009C3CAD /* LaunchScreen.storyboard */,
-				413FD58923E666C7009C3CAD /* Info.plist */,
-				413FD57C23E666C5009C3CAD /* Matthew_Lonis.xcdatamodeld */,
-				413FD58323E666C7009C3CAD /* Preview Content */,
-			);
-			path = "Matthew Lonis";
-			sourceTree = "<group>";
-		};
-		413FD58323E666C7009C3CAD /* Preview Content */ = {
-			isa = PBXGroup;
-			children = (
-				413FD58423E666C7009C3CAD /* Preview Assets.xcassets */,
-			);
-			path = "Preview Content";
-			sourceTree = "<group>";
-		};
-		413FD59123E666C7009C3CAD /* Matthew LonisTests */ = {
-			isa = PBXGroup;
-			children = (
-				413FD59223E666C7009C3CAD /* Matthew_LonisTests.swift */,
-				413FD59423E666C7009C3CAD /* Info.plist */,
-			);
-			path = "Matthew LonisTests";
-			sourceTree = "<group>";
-		};
-		413FD59C23E666C7009C3CAD /* Matthew LonisUITests */ = {
-			isa = PBXGroup;
-			children = (
-				413FD59D23E666C7009C3CAD /* Matthew_LonisUITests.swift */,
-				413FD59F23E666C7009C3CAD /* Info.plist */,
-			);
-			path = "Matthew LonisUITests";
-			sourceTree = "<group>";
-		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -160,7 +113,12 @@
 			);
 			dependencies = (
 			);
+			fileSystemSynchronizedGroups = (
+				413FD57723E666C5009C3CAD /* Matthew Lonis */,
+			);
 			name = "Matthew Lonis";
+			packageProductDependencies = (
+			);
 			productName = "Matthew Lonis";
 			productReference = 413FD57523E666C5009C3CAD /* Matthew Lonis.app */;
 			productType = "com.apple.product-type.application";
@@ -178,7 +136,12 @@
 			dependencies = (
 				413FD59023E666C7009C3CAD /* PBXTargetDependency */,
 			);
+			fileSystemSynchronizedGroups = (
+				413FD59123E666C7009C3CAD /* Matthew LonisTests */,
+			);
 			name = "Matthew LonisTests";
+			packageProductDependencies = (
+			);
 			productName = "Matthew LonisTests";
 			productReference = 413FD58E23E666C7009C3CAD /* Matthew LonisTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
@@ -196,7 +159,12 @@
 			dependencies = (
 				413FD59B23E666C7009C3CAD /* PBXTargetDependency */,
 			);
+			fileSystemSynchronizedGroups = (
+				413FD59C23E666C7009C3CAD /* Matthew LonisUITests */,
+			);
 			name = "Matthew LonisUITests";
+			packageProductDependencies = (
+			);
 			productName = "Matthew LonisUITests";
 			productReference = 413FD59923E666C7009C3CAD /* Matthew LonisUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
@@ -207,8 +175,9 @@
 		413FD56D23E666C5009C3CAD /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
-				LastSwiftUpdateCheck = 1130;
-				LastUpgradeCheck = 1130;
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2730;
+				LastUpgradeCheck = 2730;
 				ORGANIZATIONNAME = "Matthew Lonis";
 				TargetAttributes = {
 					413FD57423E666C5009C3CAD = {
@@ -225,7 +194,6 @@
 				};
 			};
 			buildConfigurationList = 413FD57023E666C5009C3CAD /* Build configuration list for PBXProject "Matthew Lonis" */;
-			compatibilityVersion = "Xcode 9.3";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -233,6 +201,8 @@
 				Base,
 			);
 			mainGroup = 413FD56C23E666C5009C3CAD;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
 			productRefGroup = 413FD57623E666C5009C3CAD /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -249,9 +219,6 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				413FD58823E666C7009C3CAD /* LaunchScreen.storyboard in Resources */,
-				413FD58523E666C7009C3CAD /* Preview Assets.xcassets in Resources */,
-				413FD58223E666C7009C3CAD /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -276,10 +243,6 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				413FD57923E666C5009C3CAD /* AppDelegate.swift in Sources */,
-				413FD57E23E666C5009C3CAD /* Matthew_Lonis.xcdatamodeld in Sources */,
-				413FD58023E666C5009C3CAD /* ContentView.swift in Sources */,
-				413FD57B23E666C5009C3CAD /* SceneDelegate.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -287,7 +250,6 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				413FD59323E666C7009C3CAD /* Matthew_LonisTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -295,7 +257,6 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				413FD59E23E666C7009C3CAD /* Matthew_LonisUITests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -314,26 +275,15 @@
 		};
 /* End PBXTargetDependency section */
 
-/* Begin PBXVariantGroup section */
-		413FD58623E666C7009C3CAD /* LaunchScreen.storyboard */ = {
-			isa = PBXVariantGroup;
-			children = (
-				413FD58723E666C7009C3CAD /* Base */,
-			);
-			name = LaunchScreen.storyboard;
-			sourceTree = "<group>";
-		};
-/* End PBXVariantGroup section */
-
 /* Begin XCBuildConfiguration section */
 		413FD5A023E666C7009C3CAD /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
-				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
 				CLANG_ENABLE_MODULES = YES;
 				CLANG_ENABLE_OBJC_ARC = YES;
 				CLANG_ENABLE_OBJC_WEAK = YES;
@@ -352,6 +302,7 @@
 				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
 				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
 				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
 				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
 				CLANG_WARN_STRICT_PROTOTYPES = YES;
 				CLANG_WARN_SUSPICIOUS_MOVE = YES;
@@ -360,9 +311,11 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = GL9KZ5T9AX;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
-				GCC_C_LANGUAGE_STANDARD = gnu11;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
 				GCC_DYNAMIC_NO_PIC = NO;
 				GCC_NO_COMMON_BLOCKS = YES;
 				GCC_OPTIMIZATION_LEVEL = 0;
@@ -376,13 +329,17 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
 			};
 			name = Debug;
 		};
@@ -390,10 +347,10 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
-				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
 				CLANG_ENABLE_MODULES = YES;
 				CLANG_ENABLE_OBJC_ARC = YES;
 				CLANG_ENABLE_OBJC_WEAK = YES;
@@ -412,6 +369,7 @@
 				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
 				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
 				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
 				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
 				CLANG_WARN_STRICT_PROTOTYPES = YES;
 				CLANG_WARN_SUSPICIOUS_MOVE = YES;
@@ -420,9 +378,11 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = GL9KZ5T9AX;
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				GCC_C_LANGUAGE_STANDARD = gnu11;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
 				GCC_NO_COMMON_BLOCKS = YES;
 				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
 				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
@@ -430,12 +390,15 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_COMPILATION_MODE = wholemodule;
-				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
 				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
@@ -445,17 +408,24 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_ASSET_PATHS = "\"Matthew Lonis/Preview Content\"";
-				DEVELOPMENT_TEAM = GL9KZ5T9AX;
+				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
-				INFOPLIST_FILE = "Matthew Lonis/Info.plist";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
+				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "mrlonis.Matthew-Lonis";
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_VERSION = 5.0;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
@@ -465,17 +435,24 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_ASSET_PATHS = "\"Matthew Lonis/Preview Content\"";
-				DEVELOPMENT_TEAM = GL9KZ5T9AX;
+				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
-				INFOPLIST_FILE = "Matthew Lonis/Info.plist";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
+				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "mrlonis.Matthew-Lonis";
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_VERSION = 5.0;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Release;
@@ -483,62 +460,48 @@
 		413FD5A623E666C7009C3CAD /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = GL9KZ5T9AX;
-				INFOPLIST_FILE = "Matthew LonisTests/Info.plist";
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-					"@loader_path/Frameworks",
-				);
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "mrlonis.Matthew-LonisTests";
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_VERSION = 5.0;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_EMIT_LOC_STRINGS = NO;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Matthew Lonis.app/Matthew Lonis";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Matthew Lonis.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Matthew Lonis";
 			};
 			name = Debug;
 		};
 		413FD5A723E666C7009C3CAD /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = GL9KZ5T9AX;
-				INFOPLIST_FILE = "Matthew LonisTests/Info.plist";
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-					"@loader_path/Frameworks",
-				);
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "mrlonis.Matthew-LonisTests";
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_VERSION = 5.0;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_EMIT_LOC_STRINGS = NO;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Matthew Lonis.app/Matthew Lonis";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Matthew Lonis.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Matthew Lonis";
 			};
 			name = Release;
 		};
 		413FD5A923E666C7009C3CAD /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = GL9KZ5T9AX;
-				INFOPLIST_FILE = "Matthew LonisUITests/Info.plist";
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-					"@loader_path/Frameworks",
-				);
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "mrlonis.Matthew-LonisUITests";
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_VERSION = 5.0;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_EMIT_LOC_STRINGS = NO;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_TARGET_NAME = "Matthew Lonis";
 			};
@@ -547,18 +510,14 @@
 		413FD5AA23E666C7009C3CAD /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = GL9KZ5T9AX;
-				INFOPLIST_FILE = "Matthew LonisUITests/Info.plist";
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-					"@loader_path/Frameworks",
-				);
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "mrlonis.Matthew-LonisUITests";
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_VERSION = 5.0;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_EMIT_LOC_STRINGS = NO;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_TARGET_NAME = "Matthew Lonis";
 			};
@@ -604,19 +563,6 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
-
-/* Begin XCVersionGroup section */
-		413FD57C23E666C5009C3CAD /* Matthew_Lonis.xcdatamodeld */ = {
-			isa = XCVersionGroup;
-			children = (
-				413FD57D23E666C5009C3CAD /* Matthew_Lonis.xcdatamodel */,
-			);
-			currentVersion = 413FD57D23E666C5009C3CAD /* Matthew_Lonis.xcdatamodel */;
-			path = Matthew_Lonis.xcdatamodeld;
-			sourceTree = "<group>";
-			versionGroupType = wrapper.xcdatamodel;
-		};
-/* End XCVersionGroup section */
 	};
 	rootObject = 413FD56D23E666C5009C3CAD /* Project object */;
 }

@@ -9,40 +9,19 @@
 import SwiftUI
 
 struct ContentView: View {
-    @State private var selection = 0
-    
-    var home_view: some View {
-        VStack {
-            Text("Matthew")
-                .font(.title)
-        }
-    }
-    
     var body: some View {
-        TabView(selection: $selection){
-            home_view
-                .tabItem {
-                    VStack {
-                        Image("first")
-                        Text("First")
-                    }
+        TabView {
+            Tab("First", systemImage: "circle.fill") {
+                HomeView()
             }
-            .tag(0)
-            Text("Second View")
-                .font(.title)
-                .tabItem {
-                    VStack {
-                        Image("second")
-                        Text("Second")
-                    }
+            Tab("Second", systemImage: "square.fill") {
+                Text("Second View")
+                    .font(.title)
             }
-            .tag(1)
         }
     }
 }
 
-struct ContentView_Previews: PreviewProvider {
-    static var previews: some View {
-        ContentView()
-    }
+#Preview {
+    ContentView()
 }
